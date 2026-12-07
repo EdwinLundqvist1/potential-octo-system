@@ -9,4 +9,4 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - name: Kontrollera att sidan har en rubrik
-      run: grep "<h1>" index.html
+        run: grep "<h1>" index.html
